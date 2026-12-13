@@ -312,56 +312,49 @@
       "automerge": true
     },
     {
-      "matchSourceUrlPrefixes": [
-        "https://github.com/RocketSurgeonsGuild"
-      ],
-      "labels": [
-        ":package: dependencies"
-      ],
-      "groupName": "Rocket Surgery Other"
-    },
-    {
-      "matchSourceUrls": [
-        "https://github.com/RocketSurgeonsGuild/LaunchPad"
-      ],
-      "labels": [
-        ":package: dependencies"
-      ],
+      "matchSourceUrls": ["https://github.com/RocketSurgeonsGuild/LaunchPad"],
+      "labels": [":package: dependencies"],
       "groupName": "Rocket Surgery Launch Pad"
     },
     {
-      "matchSourceUrls": [
-        "https://github.com/RocketSurgeonsGuild/Conventions"
-      ],
-      "labels": [
-        ":package: dependencies"
-      ],
-      "groupName": "Rocket Surgery Conventions"
+      "matchSourceUrls": ["https://github.com/RocketSurgeonsGuild/Specular"],
+      "labels": [":package: dependencies"],
+      "groupName": "Specular",
+      "automerge": true
     },
     {
-      "matchManagers": [
-        "nuget"
-      ],
-      "matchPackagePatterns": [
-        "^Rocket\\.Surgery\\.Conventions",
-        "^Rocket\\.Surgery\\.CommandLine$",
-        "^Rocket\\.Surgery\\.Hosting$",
-        "^Rocket\\.Surgery\\.WebAssembly.Hosting$",
-        "^Rocket\\.Surgery\\.Aspire.Hosting$"
-      ],
-      "labels": [
-        ":package: dependencies"
-      ],
-      "groupName": "Rocket Surgery Conventions"
+      "matchSourceUrls": ["https://github.com/RocketSurgeonsGuild/Dovetail"],
+      "labels": [":package: dependencies"],
+      "groupName": "Dovetail",
+      "automerge": true
+    },
+    {
+      "matchSourceUrls": ["https://github.com/RocketSurgeonsGuild/Optionary"],
+      "labels": [":package: dependencies"],
+      "groupName": "Optionary",
+      "automerge": true
     },
     {
       "matchSourceUrls": [
-        "https://github.com/RocketSurgeonsGuild/Testing"
+        "https://github.com/RocketSurgeonsGuild/Chirograph"
       ],
-      "labels": [
-        ":truck: private-dependencies"
+      "labels": [":package: dependencies"],
+      "groupName": "Chirograph",
+      "automerge": true
+    },
+    {
+      "matchSourceUrls": [
+        "https://github.com/RocketSurgeonsGuild/modular-pipelines-extensions"
       ],
-      "groupName": "Rocket Surgery Testing"
+      "labels": [":truck: private-dependencies"],
+      "groupName": "RSG MP Extensions",
+      "automerge": true
+    },
+    {
+      "matchSourceUrls": ["https://github.com/RocketSurgeonsGuild/Testing"],
+      "labels": [":truck: private-dependencies"],
+      "groupName": "Rocket Surgery Testing",
+      "automerge": true
     },
     {
       "matchSourceUrls": [
@@ -792,10 +785,7 @@
         "mcr.microsoft.com/vscode/devcontainers/**",
         "Sourcy.*",
         "Rocket.Surgery.ModularPipelines.Extensions",
-        "Joinery.Dovetail.ModularPipelines",
-        "Joinery.Dovetail.Sdk",
         "Microsoft.VisualStudio.SolutionPersistence",
-        "Specular",
         "MSBuild.ProjectCreation",
         "MSBuild.StructuredLogger.Utils",
         "ProcessX",
