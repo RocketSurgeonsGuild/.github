@@ -9,6 +9,7 @@
     ":enableVulnerabilityAlertsWithLabel(:old_key: security)",
     ":semanticCommitsDisabled"
   ],
+  "minimumReleaseAgeBehaviour": "timestamp-optional",
   "prHourlyLimit": 10,
   "prConcurrentLimit": 0,
   "recreateWhen": "auto",
@@ -68,6 +69,10 @@
     "114827586+autofix-ci[bot]@users.noreply.github.com"
   ],
   "packageRules": [
+    {
+      "matchManagers": "mise",
+  "minimumReleaseAge": "24h"
+    },
     {
       "matchManagers": [
         "nuget"
